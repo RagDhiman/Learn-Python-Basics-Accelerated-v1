@@ -1,5 +1,5 @@
 # Division operator return type
-some_result = 5 / 2
+some_result = 6 / 2
 
 print(some_result)
 print(type(some_result))
