@@ -10,4 +10,4 @@ if current_temp < summer_temp or raining:
     print("Today is a cold day!")
     print("Or it's raining today!")
 
-print("Good bye!")
+print("Goodbye!")

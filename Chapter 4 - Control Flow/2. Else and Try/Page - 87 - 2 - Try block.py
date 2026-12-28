@@ -4,4 +4,4 @@ try:
 except ValueError:
     print("Please enter a number!")
 finally:
-    print("Good bye!")
+    print("Goodbye!")

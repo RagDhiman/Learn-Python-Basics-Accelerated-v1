@@ -14,4 +14,4 @@ elif current_temp < summer_temp:
 else:
     print("What weather?")
 
-print("Good bye!")
+print("Goodbye!")
